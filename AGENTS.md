@@ -59,6 +59,6 @@ ffmpeg -v error -xerror -i "$take/final/film.mp4" -f null -
 
 Inspect the full-resolution film and cover. Check readable captions, touch placement, both screens at delivery, the final move and any QR card. Listen for chirps and tune playback when audio is requested. Confirm 25 fps, the requested dimensions, H.264 video and AAC audio. Report any checks you couldn't perform.
 
-Hand back `final/film.mp4`, `final/cover.png` and `final/project.json` with the actual runtime and dimensions. Keep `timeline.json` alongside them. Copy to the requested destination without overwriting existing work. Keep the repository private and leave publishing to the user unless explicitly requested.
+Hand back `final/film.mp4`, `final/cover.png` and `final/project.json` with the actual runtime and dimensions. Keep `timeline.json` alongside them. Copy to the requested destination without overwriting existing work. This repository is public. Keep personal projects and exports out of Git and leave publishing to the user unless explicitly requested.
 
 For code changes, run `.venv/bin/python -m unittest discover -s tests -v` after building and render an affected example end to end.
