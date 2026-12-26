@@ -1,0 +1,20 @@
+birb.chat
+Copyright (c) 2026 Kayden D'Mello (https://birb.chat)
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+
+Studio and the included birb.chat simulator snapshot use LICENSE.
+Third-party material keeps its own licences.
+
+- simulator/third_party/atkinson: Atkinson Hyperlegible, Braille Institute of America, SIL Open Font
+  License 1.1 (OFL.txt). The bitmap fonts in ui/fonts are made from it.
+- simulator/third_party/noto-sans-sc: Noto Sans SC, copyright Adobe, SIL Open Font License 1.1 (OFL.txt),
+  one weight cut down to the characters of GB 2312. ui/fonts/px_font_cjk_2x.c, px_font_cjk_view.c
+  and px_font_cjk_1x_more.c are made from it.
+- simulator/third_party/ark-pixel: Ark Pixel Font 12px, copyright TakWolf, SIL Open Font License 1.1
+  (OFL.txt), cut down the same way. ui/fonts/px_font_cjk_1x.c is made from it.
+- simulator/lvgl-9.6.1.tar.gz contains LVGL source, including LICENCE.txt
+  (MIT), COPYRIGHTS.md and component-specific notices.
+- The offline Pinyin index was generated from GB 2312 with ICU on macOS.
+
+The studio reuses birb.chat's original pixel art, wordmark, recorded coo,
+Coo Club soundtrack and film drawings. The sample uses simulated conversations.

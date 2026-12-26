@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Video Studio · birb.chat</title>
+  <link rel="stylesheet" href="studio.css" />
+  <header>
+    <div class="brand">
+      <i class="birb"></i><img src="wordmark.png" alt="birb.chat" /><b
+        >Video Studio</b
+      >
+    </div>
+    <div class="actions">
+      <button id="open">Open project</button
+      ><input hidden type="file" id="file" accept=".json" /><button id="save">
+        Save project</button
+      ><button class="ink" id="export">Export MP4 ↓</button>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <div class="eyebrow">Project</div>
+      <select id="template" aria-label="Load a starter project">
+        <option value="facebook">Sticky showcase</option>
+        <option value="night-owls">Night owls</option>
+        <option value="quick">Best of three</option>
+        <option value="custom" disabled>My project</option>
+      </select>
+      <div class="split">
+        <h2>Storyboard</h2>
+        <span id="count"></span>
+      </div>
+      <div id="list"></div>
+      <button id="add">＋ Add scene</button>
+      <label class="switch"
+        ><input type="checkbox" id="end" /> Closing card</label
+      >
+      <div class="rule"></div>
+      <div class="eyebrow">Cast</div>
+      <div id="cast"></div>
+    </aside>
+    <section id="stage">
+      <div class="split">
+        <strong id="status" role="status">Two Sticky simulators</strong
+        ><button id="preview">Update preview</button>
+      </div>
+      <div class="screen">
+        <video
+          id="video"
+          playsinline
+          preload="auto"
+          poster="/cover.png"
+          src="/sample.mp4"
+        ></video>
+      </div>
+      <div class="split player">
+        <button id="play">Play</button><span id="elapsed">00:00</span>
+        <input
+          type="range"
+          id="seek"
+          min="0"
+          step="0.04"
+          value="0"
+          aria-label="Seek"
+        />
+        <button id="mute">Mute</button
+        ><button id="fullscreen" aria-label="Full screen">⛶</button>
+      </div>
+      <div class="bar" hidden><span id="progress"></span></div>
+      <div class="split meta">
+        <span id="resolution"></span><span id="duration"></span>
+      </div>
+      <div id="result" hidden></div>
+    </section>
+    <aside id="settings">
+      <div class="split">
+        <div class="eyebrow" id="sceneNo"></div>
+        <div id="arrange">
+          <button id="up" aria-label="Move up">↑</button
+          ><button id="down" aria-label="Move down">↓</button
+          ><button id="remove">Remove</button>
+        </div>
+      </div>
+      <h2 id="title"></h2>
+      <div id="fields"></div>
+      <div class="rule"></div>
+      <h2>Film settings</h2>
+      <select id="format" aria-label="Video format">
+        <option value="feed">4:5 · Facebook feed</option>
+        <option value="story">9:16 · Reels &amp; Stories</option>
+      </select>
+      <label class="switch"
+        ><input type="checkbox" id="touch" /> Show touch rings</label
+      >
+      <label class="switch"
+        ><input type="checkbox" id="sound" /> Sticky sounds &amp; tunes</label
+      >
+      <label class="switch"
+        ><input type="checkbox" id="music" /> Coo Club soundtrack</label
+      >
+    </aside>
+  </main>
+  <dialog id="picker">
+    <div class="split">
+      <h2>Add a scene</h2>
+      <button id="close">Close</button>
+    </div>
+    <p>Games always finish the conversation.</p>
+    <div id="choices"></div>
+  </dialog>
+  <script src="studio.js" type="module"></script>
+</html>

@@ -1,0 +1,5 @@
+[project]
+name = "birb-video-studio"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["pillow>=11", "numpy>=2.1", "qrcode>=8"]

@@ -1,0 +1,11 @@
+{
+  "names":["Pip","Dot"],"music":true,"sound":true,"touch":true,"format":"feed",
+  "scenes":[
+    {"kind":"chat","side":0,"value":"coo coo?","title":"What if two Stickies could chat?","sub":"Meet {left} and {right}, two Sticky simulators."},
+    {"kind":"reaction","side":1,"value":"starry","title":"A very excited pigeon","sub":"{right} has a few things to say."},
+    {"kind":"draw","side":1,"value":"cat","title":"Draw a reply","sub":"A cat in a pigeon chat? Bold move, {right}."},
+    {"kind":"tune","side":0,"value":"13586531","title":"Send a little tune","sub":"{left} taps it out. {right} plays it back."},
+    {"kind":"game","side":0,"value":"four","title":"Four in a Row","sub":"Can you spot the diagonal?"}
+  ],
+  "outro":{"title":"Got a Sticky?","sub":"Come test birb.chat with us.","label":"Join the beta on Discord","url":"https://discord.gg/J5kFT5ak6"}
+}

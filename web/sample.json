@@ -1,0 +1,179 @@
+{
+  "frames": 1030,
+  "events": [
+    [
+      62,
+      81,
+      0,
+      "chat"
+    ],
+    [
+      147,
+      166,
+      1,
+      "reaction"
+    ],
+    [
+      366,
+      385,
+      1,
+      "draw"
+    ],
+    [
+      507,
+      526,
+      0,
+      "tune"
+    ],
+    [
+      646,
+      662,
+      0,
+      "invite"
+    ],
+    [
+      691,
+      705,
+      1,
+      "join"
+    ],
+    [
+      728,
+      736,
+      0,
+      "move"
+    ],
+    [
+      752,
+      760,
+      1,
+      "move"
+    ],
+    [
+      776,
+      784,
+      0,
+      "move"
+    ],
+    [
+      800,
+      808,
+      1,
+      "move"
+    ],
+    [
+      824,
+      832,
+      0,
+      "move"
+    ],
+    [
+      848,
+      856,
+      1,
+      "move"
+    ],
+    [
+      872,
+      880,
+      0,
+      "move"
+    ],
+    [
+      896,
+      904,
+      1,
+      "move"
+    ],
+    [
+      920,
+      928,
+      0,
+      "move"
+    ],
+    [
+      944,
+      952,
+      1,
+      "move"
+    ],
+    [
+      968,
+      976,
+      0,
+      "move"
+    ]
+  ],
+  "chapters": [
+    {
+      "kind": "chat",
+      "side": 0,
+      "value": "coo coo?",
+      "title": "What if two Stickies could chat?",
+      "sub": "Meet {left} and {right}, two Sticky simulators.",
+      "start": 0,
+      "end": 110
+    },
+    {
+      "kind": "reaction",
+      "side": 1,
+      "value": "starry",
+      "title": "A very excited pigeon",
+      "sub": "{right} has a few things to say.",
+      "start": 110,
+      "end": 195
+    },
+    {
+      "kind": "draw",
+      "side": 1,
+      "value": "cat",
+      "title": "Draw a reply",
+      "sub": "A cat in a pigeon chat? Bold move, {right}.",
+      "start": 195,
+      "end": 414
+    },
+    {
+      "kind": "tune",
+      "side": 0,
+      "value": "13586531",
+      "title": "Send a little tune",
+      "sub": "{left} taps it out. {right} plays it back.",
+      "start": 414,
+      "end": 623
+    },
+    {
+      "kind": "game",
+      "side": 0,
+      "value": "four",
+      "title": "Four in a Row",
+      "sub": "Can you spot the diagonal?",
+      "start": 623,
+      "resultAt": 978,
+      "result": "Pip wins!",
+      "end": 1030
+    }
+  ],
+  "checks": [
+    "chat delivered to Dot",
+    "reaction delivered to Pip",
+    "draw delivered to Pip",
+    "tune delivered to Dot",
+    "Received tune played",
+    "invite delivered to Dot",
+    "join delivered to Pip",
+    "move delivered to Dot",
+    "move delivered to Pip",
+    "move delivered to Dot",
+    "move delivered to Pip",
+    "move delivered to Dot",
+    "move delivered to Pip",
+    "move delivered to Dot",
+    "move delivered to Pip",
+    "move delivered to Dot",
+    "move delivered to Pip",
+    "move delivered to Dot",
+    "Both boards finished Four in a row with 11 moves"
+  ],
+  "total": 1150,
+  "fps": 25
+}

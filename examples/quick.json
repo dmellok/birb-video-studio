@@ -1,0 +1,8 @@
+{
+  "names":["Pip","Dot"],"music":true,"sound":true,"touch":true,"format":"feed",
+  "scenes":[
+    {"kind":"chat","side":0,"value":"one more?","title":"Best of three?","sub":"{left} and {right} in the Sticky simulator."},
+    {"kind":"game","side":1,"value":"three","title":"Noughts & crosses","sub":"Watch both screens."}
+  ],
+  "outro":null
+}

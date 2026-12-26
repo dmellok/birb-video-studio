@@ -1,0 +1,10 @@
+{
+  "names":["Pip","Dot"],"music":true,"sound":true,"touch":true,"format":"story",
+  "scenes":[
+    {"kind":"chat","side":1,"value":"still awake?","title":"Night owls","sub":"Two Sticky simulators. One last game."},
+    {"kind":"draw","side":0,"value":"moon","title":"Wide awake","sub":"{left} sends a little moonlight."},
+    {"kind":"tune","side":1,"value":"86531","title":"Sound on","sub":"A five-note challenge from {right}."},
+    {"kind":"game","side":0,"value":"chess","title":"Chess before bed","sub":"Keep an eye on the white queen."}
+  ],
+  "outro":{"title":"Your move","sub":"Try birb.chat on two Stickies.","label":"Meet the birbs","url":"https://birb.chat"}
+}

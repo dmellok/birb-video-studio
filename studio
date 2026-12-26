@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+for tool in uv cmake ninja ffmpeg; do
+  command -v "$tool" >/dev/null || { echo "Missing $tool. On macOS run: brew install uv cmake ninja ffmpeg"; exit 1; }
+done
+uv sync --frozen
+if [ ! -f build/build.ninja ]; then
+  cmake -S simulator -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DPython3_EXECUTABLE="$PWD/.venv/bin/python"
+fi
+cmake --build build --target sticky --parallel 8
+exec .venv/bin/python studio.py "$@"
